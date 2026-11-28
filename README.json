@@ -19,7 +19,7 @@
             "open_issues": 410,
             "owner": "Textualize",
             "repo": "rich",
-            "stars": 57912,
+            "stars": 57925,
             "topics": [
               "ansi-colors",
               "emoji",
@@ -57,7 +57,7 @@
             "open_issues": 420,
             "owner": "Textualize",
             "repo": "textual",
-            "stars": 37754,
+            "stars": 37759,
             "topics": [
               "cli",
               "framework",
@@ -148,7 +148,7 @@
                 "open_issues": 45,
                 "owner": "Textualize",
                 "repo": "frogmouth",
-                "stars": 3326,
+                "stars": 3327,
                 "topics": [
                   "markdown",
                   "markdown-viewer",
@@ -325,7 +325,7 @@
                 "open_issues": 5,
                 "owner": "eliasdorneles",
                 "repo": "upiano",
-                "stars": 797,
+                "stars": 796,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:36:37.041Z"
@@ -916,7 +916,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:09:16.185Z",
+    "last_updated": "2026-11-28T22:31:47.104Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome projects related to Textualize",
