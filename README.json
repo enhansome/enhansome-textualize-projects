@@ -16,10 +16,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-13T17:46:06Z",
-            "open_issues": 411,
+            "open_issues": 412,
             "owner": "Textualize",
             "repo": "rich",
-            "stars": 57936,
+            "stars": 57947,
             "topics": [
               "ansi-colors",
               "emoji",
@@ -54,10 +54,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-09T13:42:07Z",
-            "open_issues": 422,
+            "open_issues": 423,
             "owner": "Textualize",
             "repo": "textual",
-            "stars": 37776,
+            "stars": 37787,
             "topics": [
               "cli",
               "framework",
@@ -85,7 +85,7 @@
             "open_issues": 59,
             "owner": "Textualize",
             "repo": "rich-cli",
-            "stars": 3784,
+            "stars": 3783,
             "topics": [
               "markdown",
               "rich",
@@ -120,7 +120,7 @@
                 "open_issues": 38,
                 "owner": "Textualize",
                 "repo": "toolong",
-                "stars": 3972,
+                "stars": 3971,
                 "topics": [
                   "jsonl",
                   "rich",
@@ -176,7 +176,7 @@
                 "open_issues": 27,
                 "owner": "darrenburns",
                 "repo": "elia",
-                "stars": 2482,
+                "stars": 2481,
                 "topics": [
                   "ai",
                   "chatgpt",
@@ -217,7 +217,7 @@
                 "open_issues": 3,
                 "owner": "PabloLec",
                 "repo": "RecoverPy",
-                "stars": 1799,
+                "stars": 1800,
                 "topics": [
                   "cli",
                   "console",
@@ -451,8 +451,8 @@
                 "id": 682178106,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-01T22:27:23Z",
-                "open_issues": 0,
+                "last_commit": "2026-12-01T06:28:10Z",
+                "open_issues": 1,
                 "owner": "anze3db",
                 "repo": "django-tui",
                 "stars": 302,
@@ -916,7 +916,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T22:46:40.960Z",
+    "last_updated": "2026-12-01T07:08:34.942Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome projects related to Textualize",
