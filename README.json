@@ -16,10 +16,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-13T17:46:06Z",
-            "open_issues": 412,
+            "open_issues": 411,
             "owner": "Textualize",
             "repo": "rich",
-            "stars": 57947,
+            "stars": 57982,
             "topics": [
               "ansi-colors",
               "emoji",
@@ -54,10 +54,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-09T13:42:07Z",
-            "open_issues": 423,
+            "open_issues": 424,
             "owner": "Textualize",
             "repo": "textual",
-            "stars": 37787,
+            "stars": 37805,
             "topics": [
               "cli",
               "framework",
@@ -82,7 +82,7 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-10-27T06:07:30Z",
-            "open_issues": 59,
+            "open_issues": 55,
             "owner": "Textualize",
             "repo": "rich-cli",
             "stars": 3783,
@@ -148,7 +148,7 @@
                 "open_issues": 45,
                 "owner": "Textualize",
                 "repo": "frogmouth",
-                "stars": 3328,
+                "stars": 3329,
                 "topics": [
                   "markdown",
                   "markdown-viewer",
@@ -176,7 +176,7 @@
                 "open_issues": 27,
                 "owner": "darrenburns",
                 "repo": "elia",
-                "stars": 2481,
+                "stars": 2482,
                 "topics": [
                   "ai",
                   "chatgpt",
@@ -217,7 +217,7 @@
                 "open_issues": 3,
                 "owner": "PabloLec",
                 "repo": "RecoverPy",
-                "stars": 1800,
+                "stars": 1801,
                 "topics": [
                   "cli",
                   "console",
@@ -259,7 +259,7 @@
                 "open_issues": 10,
                 "owner": "1j01",
                 "repo": "textual-paint",
-                "stars": 1132,
+                "stars": 1133,
                 "topics": [
                   "ansi-art",
                   "ansi-editor",
@@ -451,8 +451,8 @@
                 "id": 682178106,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-12-01T06:28:10Z",
-                "open_issues": 1,
+                "last_commit": "2026-12-01T22:55:12Z",
+                "open_issues": 0,
                 "owner": "anze3db",
                 "repo": "django-tui",
                 "stars": 302,
@@ -916,7 +916,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T07:08:34.942Z",
+    "last_updated": "2026-12-02T14:00:02.264Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome projects related to Textualize",
